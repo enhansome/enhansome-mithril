@@ -19,7 +19,7 @@
             "open_issues": 28,
             "owner": "MithrilJS",
             "repo": "mithril.js",
-            "stars": 14517,
+            "stars": 14516,
             "topics": [
               "framework",
               "javascript",
@@ -48,7 +48,7 @@
             "open_issues": 28,
             "owner": "MithrilJS",
             "repo": "mithril.js",
-            "stars": 14517,
+            "stars": 14516,
             "topics": [
               "framework",
               "javascript",
@@ -77,7 +77,7 @@
             "open_issues": 28,
             "owner": "MithrilJS",
             "repo": "mithril.js",
-            "stars": 14517,
+            "stars": 14516,
             "topics": [
               "framework",
               "javascript",
@@ -111,10 +111,10 @@
                 "language": "TypeScript",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-27T18:37:15Z",
-                "open_issues": 960,
+                "open_issues": 961,
                 "owner": "tutao",
                 "repo": "tutanota",
-                "stars": 8213,
+                "stars": 8217,
                 "topics": [
                   "email",
                   "encryption",
@@ -670,7 +670,7 @@
             "open_issues": 28,
             "owner": "MithrilJS",
             "repo": "mithril.js",
-            "stars": 14517,
+            "stars": 14516,
             "topics": [
               "framework",
               "javascript",
@@ -916,7 +916,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:51:55.016Z",
+    "last_updated": "2026-11-29T14:51:07.128Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Mithril awesome",
